@@ -37,7 +37,7 @@ function Courses() {
                    
                      <div className='flex flex-col gap-5'>
                        <h1 className='text-secondary text-xl'>{courses[selectedItemIndex].title}</h1>
-                        <p className='text-white'>bhgfgg vgfsgf cgfdrdcf cgfdrgf cvzdaDs hhjuhjhvgf ghdvcbvhdfgcbcgfdc
+                        <p className='text-white'>
                         </p>
         
         
@@ -49,4 +49,4 @@ function Courses() {
   )
 }
 
-export default Courses
+export default Courses;
